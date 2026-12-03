@@ -1,6 +1,6 @@
 def read_file() -> list[str]:
     with open('input.txt') as f:
-        return f.readlines()
+        return [l.strip() for l in f.readlines()]
 
 
 def read_file_ints() -> list[int]:
